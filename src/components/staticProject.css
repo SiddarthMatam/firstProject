@@ -1,0 +1,109 @@
+.nav li{
+    display:inline-block;
+    padding:30px;
+}
+
+.nav-container{
+    margin-left:600px;
+}
+
+.main-container{
+    border-radius: 20px;
+    margin:10px;
+    padding:15px;
+    display: flex;
+    background-color: aliceblue;
+}
+
+.logo-block{
+    padding-top:15px;
+    padding-right:20px;
+    padding-left:10px;
+}
+
+.logo-image{
+    height:70px;
+    width:70px;
+    border-radius:100px;
+}
+
+body{
+    background-color:#BEF2C2;
+}
+
+.lap-img{
+    height:180px;
+    width:250px;
+    border-radius:20px;
+}
+
+.hello-container{
+    display: flex;
+    margin:10px;
+    margin-top: 25px;
+    padding:20px;
+    background-color:aliceblue;
+    border-radius: 20px;
+
+}
+
+.img-container{
+    margin-left:650px;
+}
+
+.con-2-btn{
+    background-color:#2babfa;
+    padding:15px;
+    border-radius:7px;
+    border:none;
+}
+
+.containers-div{
+    display:flex;
+}
+
+.topic-con{
+    background-color:#fff;
+    margin:10px;
+    border-radius:10px;
+    padding:20px;
+}
+
+.con-2-btn:hover{
+    background-color: violet;
+}
+
+.concept-con{
+    display: flex;
+}
+
+.name-container{
+    display: flex;
+}
+
+.main-heading{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:30px;
+    font-weight:20px;
+}
+
+.topic-head{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main-desc{
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgb(0, 147, 147);
+}
+
+.con-desc{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hlink{
+    color:#000;
+}
+
+.hlink:hover{
+    color:rgb(0, 147, 147);
+}
