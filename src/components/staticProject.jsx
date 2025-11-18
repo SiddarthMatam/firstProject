@@ -1,9 +1,9 @@
 import React from 'react'
 import './staticProject.css'
 
-function staticProject() {
-  return (
-    <body>
+function StaticProject() {
+  return ( 
+     <>
     <div className="main-container">
         <div className="name-container">
             <div className="logo-block">
@@ -86,8 +86,8 @@ function staticProject() {
     <a href="#" target="_blank">
         <button className="con-2-btn">Explore More</button>
     </a>
-</body>
+</>
   )
 }
 
-export default staticProject
+export default StaticProject
